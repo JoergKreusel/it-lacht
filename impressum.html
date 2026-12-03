@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Impressum – IT lacht!</title>
+
+    <style>
+        :root {
+            --dark: #101d35;
+            --cyan: #35d6dc;
+            --yellow: #ffd447;
+            --white: #ffffff;
+            --muted: #b8c5d8;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 30px 20px;
+            font-family: Arial, Helvetica, sans-serif;
+            background: var(--dark);
+            color: var(--white);
+            line-height: 1.7;
+        }
+
+        main {
+            width: min(700px, 100%);
+            margin: 40px auto;
+        }
+
+        h1, h2 {
+            color: var(--cyan);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+        }
+
+        a {
+            color: var(--yellow);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .content {
+            padding: 30px;
+            background: #1b2b48;
+            border: 1px solid #304463;
+            border-radius: 12px;
+        }
+
+        .back {
+            display: inline-block;
+            margin-top: 25px;
+        }
+
+        footer {
+            text-align: center;
+            color: var(--muted);
+            font-size: 0.9rem;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<main>
+    <h1>Impressum</h1>
+
+    <div class="content">
+
+        <h2>Angaben gemäß § 5 DDG</h2>
+
+        <p>
+            <strong>IT lacht!</strong><br>
+            Betreiber: Jörg Kreusel<br>
+            Am Hasenlauf 14<br>
+            67591 Offstein<br>
+            Deutschland
+        </p>
+
+        <h2>Kontakt</h2>
+
+        <p>
+            E-Mail:
+            <a href="mailto:joerg.kreusel@myquix.de">
+                joerg.kreusel@myquix.de
+            </a>
+            <br>
+
+            Telefon: 0178-7854877
+        </p>
+
+    </div>
+
+    <a class="back" href="index.html">
+        ← Zurück zu IT lacht!
+    </a>
+
+    <footer>
+        © <span id="year"></span> IT lacht!
+    </footer>
+</main>
+
+<script>
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
